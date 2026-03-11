@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Benvenuti al corso</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 25%, #0f3460 50%, #533483 75%, #e94560 100%);
+    }
+
+    .messaggio {
+      text-align: center;
+      color: #ffffff;
+      font-family: 'Georgia', serif;
+      font-size: clamp(3rem, 8vw, 7rem);
+      font-weight: bold;
+      letter-spacing: 0.05em;
+      text-shadow:
+        0 0 20px rgba(233, 69, 96, 0.8),
+        0 0 40px rgba(83, 52, 131, 0.6),
+        3px 3px 10px rgba(0, 0, 0, 0.5);
+      padding: 1rem 2rem;
+      animation: pulsa 3s ease-in-out infinite;
+    }
+
+    @keyframes pulsa {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.03); }
+    }
+  </style>
+</head>
+<body>
+  <div class="messaggio">Benvenuti al corso !!!</div>
+</body>
+</html>
